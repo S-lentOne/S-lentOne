@@ -66,7 +66,7 @@ RC ACTIVITY: WITHIN ACCEPTABLE PARAMETERS.
 </tr>
 </table>
 
-> **「The world isn't wrong. It's just badly implemented.」**
+> **「The world isn't wrong, just badly implemented」**
 
 ---
 
