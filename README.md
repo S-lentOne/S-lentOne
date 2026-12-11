@@ -74,13 +74,13 @@ RC ACTIVITY: WITHIN ACCEPTABLE PARAMETERS.
 
 ```
 ╔══════════════════════════════════════════════════════════════╗
-║                      SYSTEM // ONLINE                        ║
+║                      SYSTEM // ONLINE                                   ║
 ╠══════════════════════════════════════════════════════════════╣
-║ MELCHIOR-1   : ANALYSIS       [ONLINE]                       ║
-║ BALTHASAR-2  : REASONING      [ONLINE]                       ║
-║ CASPER-3     : CHAOS          [QUESTIONABLE]                 ║
-║                                                              ║
-║ SYNCHRONIZATION RATIO:  ████████████████████  98.7%          ║
+║ MELCHIOR-1   : ANALYSIS       [ONLINE]                                  ║
+║ BALTHASAR-2  : REASONING      [ONLINE]                                  ║
+║ CASPER-3     : CHAOS          [QUESTIONABLE]                            ║
+║                                                                         ║
+║ SYNCHRONIZATION RATIO: ████████████████████  98.7%                  ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
@@ -221,22 +221,22 @@ SECONDARY OBJECTIVE:
 
 ```text
 ┌────────────────────────────────────────────────────────────┐
-│ SYSTEM MESSAGE                                             │
+│ SYSTEM MESSAGE                                                        │
 ├────────────────────────────────────────────────────────────┤
-│                                                            │
-│ Hi, I'm SilentOne, also known as Mika, It took me a while  |
-| to make this, and I hope whoever sees this likes it!       |
-| You are free to copy / use this.                           |
-│                                                            │
-| Inspirations were taken from Tokyo Ghoul, Neon Genesis     |
-| Evangelion and Jojo's Bizzare Adventures(just references)  │
-│                                                            │
-│ Pull requests are welcome.                                 │
-│ Bugs are inevitable.                                       │
-│ Documentation is appreciated.                              │
-│                                                            │
-│ Oh yeah, I use Arch btw                                    │
-│                                                            │
+│                                                                       │
+│ Hi, I'm SilentOne, also known as Mika, It took me a while             |
+| to make this, and I hope whoever sees this likes it!                  |
+| You are free to copy / use this.                                      |
+│                                                                       │
+| Inspirations were taken from Tokyo Ghoul, Neon Genesis                |
+| Evangelion and Jojo's Bizzare Adventures(just references)             │
+│                                                                       │
+│ Pull requests are welcome.                                            │
+│ Bugs are inevitable.                                                  │
+│ Documentation is appreciated.                                         │
+│                                                                       │
+│ Oh yeah, I use Arch btw                                               │
+│                                                                       │
 └────────────────────────────────────────────────────────────┘
 ```
 
